@@ -1,2 +1,2 @@
 # Games
-- [September 11, 2021](#readme.md)
+- [September 11, 2021](#../../blob/master/readme.md)
